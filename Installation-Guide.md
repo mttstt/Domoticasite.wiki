@@ -34,15 +34,14 @@ Original file:
     ...
 You need to remove @ symbol and version number after it, so your file should look like this:
 
-   meteor-base             # Packages every Meteor app needs to have
-   mobile-experience       # Packages for a great mobile UX
-   mongo                   # The database Meteor supports right now
-   blaze-html-templates    # Compile .html files into Meteor Blaze views
-   reactive-var            # Reactive variable for tracker
-   jquery                  # Helpful client-side library
-   tracker                 # Meteor's client-side reactive programming library
-
-   ...
+    meteor-base             # Packages every Meteor app needs to have
+    mobile-experience       # Packages for a great mobile UX
+    mongo                   # The database Meteor supports right now
+    blaze-html-templates    # Compile .html files into Meteor Blaze views
+    reactive-var            # Reactive variable for tracker
+    jquery                  # Helpful client-side library
+    tracker                 # Meteor's client-side reactive programming library
+    ...
 * comment meteor-shell
 * Cd your dir and make meteor 
 * go to http://localhost:3000
