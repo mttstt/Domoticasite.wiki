@@ -43,5 +43,6 @@ You need to remove @ symbol and version number after it, so your file should loo
     tracker                 # Meteor's client-side reactive programming library
     ...
 * comment meteor-shell
-* Cd your dir and make meteor 
+* Cd in your dir and make meteor
+* wait and wait (2 hours and more)
 * go to http://localhost:3000
