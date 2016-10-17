@@ -11,7 +11,7 @@
 
     $HOME/meteor/meteor --version
 
-## Meteor-Kitchen (V0.9.69)
+## Migrate a Meteor-Kitchen (V0.9.69) project to raspberry
 
 * Register on http://www.meteorkitchen.com/
 * Create you site
@@ -19,7 +19,7 @@
 * Copy your site on Github on Raspberry
 * Remove .meteor/local directory
 * Remove .meteor/versions file
-* Edit .meteor/release and enter desired version 1.3.4
+* Edit .meteor/release and enter desidered version 1.3.4
 * Edit .meteor/packages file: remove version info from all packages, for example:
 
 Original file:
@@ -46,3 +46,6 @@ You need to remove @ symbol and version number after it, so your file should loo
 * Cd in your dir and make meteor
 * wait and wait (2 hours and more)
 * go to http://localhost:3000
+
+* remember update settings.json
+
