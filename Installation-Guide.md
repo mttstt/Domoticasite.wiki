@@ -46,6 +46,6 @@ You need to remove @ symbol and version number after it, so your file should loo
 * Cd in your dir and make meteor
 * wait and wait (2 hours and more)
 * go to http://localhost:3000
-
+* meteor add maazalik:highcharts-gauge
 * remember update settings.json
-
+* meteor add maazalik:highcharts-gauge
