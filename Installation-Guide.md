@@ -11,12 +11,14 @@
 
     $HOME/meteor/meteor --version
 
-## Migrate a Meteor-Kitchen (V0.9.69) project to raspberry
+## Migrate a Meteor-Kitchen (V0.9.73) project to raspberry
 
 * Register on http://www.meteorkitchen.com/
-* Create you site
-* Save on you personal Github
-* Copy your site on Github on Raspberry
+* Create your site 
+* Download your app.json file
+* Create your site on other system (no Raspberry):
+* `meteor-kitchen ./<app Name>.json ./<dir Destination> --meteor-release 1.3.4.1`
+* Copy your created site on Raspberry
 * Remove .meteor/local directory
 * Remove .meteor/versions file
 * Edit .meteor/release and enter desidered version 1.3.4
@@ -48,4 +50,3 @@ You need to remove @ symbol and version number after it, so your file should loo
 * go to http://localhost:3000
 * meteor add maazalik:highcharts-gauge
 * remember update settings.json
-* meteor add maazalik:highcharts-gauge
