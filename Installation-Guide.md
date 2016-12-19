@@ -21,8 +21,9 @@
 * Remove .meteor/local directory
 * Remove .meteor/versions file
 * cd in your dir and make:
-`npm install pi-gpio`
-`npm install node-dht-sensor`
+`meteor npm install pi-gpio`
+`meteor npm install node-dht-sensor`
+* Uncoment rows od server/server.js
 * cd in your dir and make meteor
 * wait and wait (2,5 hours and more)
 * go to http://localhost:3000
