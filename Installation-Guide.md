@@ -16,7 +16,7 @@
 * Create your site on http://www.meteorkitchen.com/
 * Download your app.json file
 * Create your site outside Raspberry (meteor-kitchen is not working on Raspberry), for examble on Windows:
-* `meteor-kitchen ./<name-app>.json ./<destination-dir> --meteor-release 1.3.4.1`
+ `meteor-kitchen ./<name-app>.json ./<destination-dir> --meteor-release 1.3.4.1`
 * Copy your created site on Raspberry
 * Remove .meteor/local directory
 * Remove .meteor/versions file
