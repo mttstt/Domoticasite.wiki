@@ -20,7 +20,6 @@
 * Copy your created site on Raspberry
 * Remove .meteor/local directory
 * Remove .meteor/versions file
-
 * cd in your dir and make meteor
 * wait and wait (2,5 hours and more)
 * go to http://localhost:3000
