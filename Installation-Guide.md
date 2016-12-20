@@ -26,9 +26,9 @@
 
     `meteor npm install pi-gpio`
 
-    `npm install wiring-pi`
+    `meteor npm install wiring-pi`
 
-    `npm install git+https://github.com/HardwareProjects/node-dht-sensor.git`
+    `meteor npm install git+https://github.com/HardwareProjects/node-dht-sensor.git`
 
 * Make these configurations in order to avoid root profile:
     http://wiringpi.com/wiringpi-update-to-2-29/
