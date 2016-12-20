@@ -24,6 +24,7 @@
 * cd in your dir and make:
 
     `meteor npm install pi-gpio`
+    `npm install wiring-pi`
     `meteor npm install node-dht-sensor`
 * Uncoment rows on server/server.js
 * cd in your dir and make:
