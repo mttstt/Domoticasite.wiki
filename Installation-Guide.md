@@ -18,15 +18,22 @@
 * Create your site outside Raspberry (meteor-kitchen is not working on Raspberry), for examble on Windows:
 
     `meteor-kitchen ./<name-app>.json ./<destination-dir> --meteor-release 1.3.4.1`
-* Copy your created site on Raspberry
+
 * Remove .meteor/local directory
 * Remove .meteor/versions file
+* Copy your created site on Raspberry
 * cd in your dir and make:
 
     `meteor npm install pi-gpio`
+
     `npm install wiring-pi`
-    `meteor npm install node-dht-sensor`
-* Uncoment rows on server/server.js
+
+    `npm install git+https://github.com/HardwareProjects/node-dht-sensor.git`
+
+* Make these configurations in order to avoid root profile:
+    http://wiringpi.com/wiringpi-update-to-2-29/
+
+* Uncomment rows on server/server.js
 * cd in your dir and make:
 
     `nohup ../meteor/meteor --settings ../production-settings.json  --release 1.3.4.1`
