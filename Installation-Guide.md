@@ -28,7 +28,9 @@
     `meteor npm install node-dht-sensor`
 * Uncoment rows on server/server.js
 * cd in your dir and make:
-    `sudo ../meteor/meteor --settings ../production-settings.json  --release 1.3.4.1`
+
+    `nohup ../meteor/meteor --settings ../production-settings.json  --release 1.3.4.1`
+
 * wait and wait (2,5 hours and more)
 * go to http://localhost:3000
 * remember update settings.json
