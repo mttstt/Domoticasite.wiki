@@ -24,8 +24,6 @@
 * Copy your created site on Raspberry
 * cd in your dir and make:
 
-    `meteor npm install pi-gpio`
-
     `meteor npm install wiring-pi`
 
     `meteor npm install git+https://github.com/HardwareProjects/node-dht-sensor.git`
