@@ -11,31 +11,31 @@
 
     $HOME/meteor/meteor --version
 
-## Migrate a Meteor-Kitchen (V0.9.73) project to raspberry
+## Create site with meteor-kitchen - http://www.meteorkitchen.com  (V0.9.73)
 
-* Create your site on http://www.meteorkitchen.com/
-* Download your app.json file
-* Create your site outside Raspberry (meteor-kitchen is not working on Raspberry), for examble on Windows:
+* Download domoticasite.json created with meteor-kitchen
+* Create the project outside Raspberry (meteor-kitchen is not working on Raspberry), for example on Windows:
 
-    `meteor-kitchen ./<name-app>.json ./<destination-dir> --meteor-release 1.3.4.1`
+    `meteor-kitchen domoticasite.json Domoticasite --meteor-release 1.3.4.1`
 
-* Remove .meteor/local directory
-* Remove .meteor/versions file
-* Copy your created site on Raspberry
-* cd in your dir and make:
+* Delete /Domoticasite/.meteor/local directory
+* Delete /Domoticasite/.meteor/versions file
+* Uncomment rows on /Domoticasite/server/server.js
+* Copy the project on Raspberry
+* Cd in the Domotica dir and make:
 
     `meteor npm install wiring-pi`
 
     `meteor npm install git+https://github.com/HardwareProjects/node-dht-sensor.git`
 
-* Make these configurations in order to avoid root profile:
-    http://wiringpi.com/wiringpi-update-to-2-29/
+* Apply the following instructions in order to avoid root profile:
 
-* Uncomment rows on server/server.js
-* cd in your dir and make:
+    `http://wiringpi.com/wiringpi-update-to-2-29/`
 
-    `nohup ../meteor/meteor --settings ../production-settings.json  --release 1.3.4.1`
+* Cd in the Domoticasite dir and make:
 
-* wait and wait (2,5 hours and more)
-* go to http://localhost:3000
-* remember update settings.json
+    `nohup ../meteor/meteor --settings ../production-settings.json &`
+
+* Wait and wait (2,5 hours and more)
+* Go to http://localhost:3000
+* Remember update settings.json
