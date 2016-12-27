@@ -34,8 +34,7 @@
 
 * Cd in the Domoticasite dir and make:
 
-    `nohup ../meteor/meteor --settings ../production-settings.json &`
+    `nohup meteor --settings ../production-settings.json &`
 
-* Wait and wait (2,5 hours and more)
+* Wait and wait (the first time 2,5 hours)
 * Go to http://localhost:3000
-* Remember update settings.json
