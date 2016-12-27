@@ -24,9 +24,9 @@
 * Copy the project on Raspberry
 * Cd in the Domotica dir and make:
 
-    `meteor npm install wiring-pi`
+    `meteor npm install --save wiring-pi`
 
-    `meteor npm install git+https://github.com/HardwareProjects/node-dht-sensor.git`
+    `meteor npm install --save git+https://github.com/HardwareProjects/node-dht-sensor.git`
 
 * Apply the following instructions in order to avoid root profile:
 
