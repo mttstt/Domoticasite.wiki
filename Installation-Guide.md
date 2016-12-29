@@ -38,3 +38,10 @@
 
 * Wait and wait (the first time 2,5 hours)
 * Go to http://localhost:3000
+
+#### In order to use auth google module
+* Add the following row in /env/enviroment:
+
+    `ROOT_URL=http://matteosetti.noip.me:3000`
+* Modify the URI redirection in https://console.developers.google.com
+
