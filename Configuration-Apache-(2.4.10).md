@@ -1,24 +1,10 @@
 ### Configuration dump1090-mutability
 
-/mods-enables/alias.conf
 
-    Alias "/dump1090/data" "/run/dump1090-mutability"
+### Configuration http 
+/sites-enables/000-default.conf
 
-    <Directory "/run/dump1090-mutability">
-         Require all granted
-    </Directory>
-
-    Alias "/dump1090" "/usr/share/dump1090-mutability/html"
-
-    <Directory "/usr/share/dump1090-mutability/html">
-           Options Indexes FollowSymLinks MultiViews
-           AllowOverride None
-           Require all granted
-           DirectoryIndex gmap.html
-    </Directory>
-
-
-### Configuration ssl
+### Configuration https
 
 /sites-enables/default-ssl.conf
 
