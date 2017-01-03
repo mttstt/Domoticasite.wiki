@@ -38,7 +38,7 @@ The Domoticasite was created with meteor-kitchen (http://www.meteorkitchen.com) 
     `http://wiringpi.com/wiringpi-update-to-2-29/`
 * Lanch meteor on Raspbbery:
 
-    `nohup meteor --settings ../production-settings.json &`
+    `nohup ../meteor/meteor --settings ../production-settings.json &`
 * Wait and wait (the first time 2,5 hours)
 * Go to http://localhost:3000
 
