@@ -1,10 +1,14 @@
-# Install guide dump1090
-
+### Install dump1090-mutability
+Required:
 * Raspberry
 * Apache 2.4
 * dump1090-mutability
 
-Add the following lines in alias.conf:
+_add link to instruction_
+
+### Configuration dump1090-mutability
+
+Add the following lines in /mods-enables/alias.conf:
 
     `Alias "/data" "/run/dump1090-mutability"
         <Directory "/run/dump1090-mutability">
