@@ -23,18 +23,35 @@ _add configurations_
                 SSLCertificateChainFile /etc/letsencrypt/live/matteosetti.noip.me/chain.pem
                 SSLCACertificatePath /etc/ssl/certs/
 
-              ProxyPass /websocket ws://localhost:3000/websocket
-              ProxyPassReverse /websocket ws://localhost:3000/websocket
+                DocumentRoot /var/www/123solar
 
-              ProxyPassMatch ^/sockjs/(.*)/websocket ws://localhost:3000/sockjs/$1/websocket
-              ProxyPass / http://localhost:3000/
-              ProxyPassReverse / http://localhost:3000/
+                <Location /webcam/>
+                       ProxyPass http://192.168.1.104:88/
+                       ProxyPassReverse http://192.168.1.104:88/
+                </Location>
 
-              BrowserMatch "MSIE [2-6]" \
-                   nokeepalive ssl-unclean-shutdown \
-                   downgrade-1.0 force-response-1.0
-              # MSIE 7 and newer should be able to use keepalive
-              BrowserMatch "MSIE [17-9]" ssl-unclean-shutdown
+                ProxyPass /123solar http://localhost/123solar
+                ProxyPassReverse /123solar http://localhost/123solar
+
+                ProxyPass /dump1090/ http://localhost/dump1090/
+                ProxyPassReverse /dump1090/ http://localhost/dump1090/
+
+                ProxyPass / http://localhost:3000/
+                ProxyPassReverse / http://localhost:3000/
+
+                RewriteEngine on
+                RewriteCond %{HTTP:UPGRADE} ^WebSocket$ [NC]
+                RewriteCond %{HTTP:CONNECTION} ^Upgrade$ [NC]
+                RewriteRule .* ws://localhost:3000%{REQUEST_URI} [P]
+                
+                BrowserMatch "MSIE [2-6]" \
+                nokeepalive ssl-unclean-shutdown \
+                downgrade-1.0 force-response-1.0
+                # MSIE 7 and newer should be able to use keepalive
+                BrowserMatch "MSIE [17-9]" ssl-unclean-shutdown
 
         </VirtualHost>
-    </IfModule>
+</IfModule>
+
+
+
