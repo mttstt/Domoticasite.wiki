@@ -1,9 +1,4 @@
-### Configuration http 
-/sites-enables/000-default.conf
-
-_add configurations_
-
-### Configuration https
+### Configuration apache 2.4.10
 
 /sites-enables/default-ssl.conf
 
