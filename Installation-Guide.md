@@ -53,3 +53,6 @@ The Domoticasite was created with meteor-kitchen (http://www.meteorkitchen.com) 
 
 * Modify the URI redirection in https://console.developers.google.com
 
+#### Othe package
+sudo apt-get install forever
+sudo apt-get install mongodb-server
