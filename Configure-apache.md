@@ -5,7 +5,7 @@
     <IfModule mod_ssl.c>
         <VirtualHost _default_:4443>
                 ServerName matteosetti.noip.me
-                ServerAdmin mtt_stt@yahoo.it
+                ServerAdmin mtt_xxx@yahoo.it
                 ErrorLog ${APACHE_LOG_DIR}/error.log
                 CustomLog ${APACHE_LOG_DIR}/access.log combined
 
