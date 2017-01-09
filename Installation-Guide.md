@@ -38,13 +38,13 @@ The Domoticasite was created with meteor-kitchen (http://www.meteorkitchen.com) 
     `http://wiringpi.com/wiringpi-update-to-2-29/`
 * Lanch meteor on Raspbbery:
 
-    `nohup ../meteor/meteor --settings ../production-settings.json &`
+    `/usr/bin/nohup /home/pi/meteor/meteor --settings ../production-settings.json &`
 * Wait and wait (the first time 2,5 hours)
 * Go to http://localhost:3000
 
 #### In order to use auth google module:
 * Add the following row in /env/enviroment:
 
-    `ROOT_URL=http://matteosetti.noip.me:3000`
+    `ROOT_URL=https://matteosetti.noip.me`
 * Modify the URI redirection in https://console.developers.google.com
 
