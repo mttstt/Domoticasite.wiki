@@ -45,6 +45,11 @@ The Domoticasite was created with meteor-kitchen (http://www.meteorkitchen.com) 
 #### In order to use auth google module:
 * Add the following row in /env/enviroment:
 
+    `PORT=443`
+
+    `MONGO_URL=mongodb://localhost/Domoticasite`
+
     `ROOT_URL=https://matteosetti.noip.me`
+
 * Modify the URI redirection in https://console.developers.google.com
 
