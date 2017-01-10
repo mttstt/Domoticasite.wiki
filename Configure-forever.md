@@ -1,3 +1,15 @@
+## Modify files in order to avoid "Unable find npm package" problem:
+
+* /home/pi/Domoticasite/node_modules/wiring-pi/lib
+
+    `module.exports = require('../build/Release/wiringPi.node');`
+
+* /home/pi/Domoticasite/node_modules/node-dht-sensor  
+    `"main": "./build/Release/node_dht_sensor.node",`
+
+    `"name": "node-dht-sensor.node",`
+
+
 ## Forever
 
 From http://stackoverflow.com/questions/25677701/how-to-run-meteor-forever-and-is-it-good-using-3rd-party-database
