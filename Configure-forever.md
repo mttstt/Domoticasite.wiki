@@ -1,14 +1,11 @@
-## Modify files in order to avoid "Unable find npm package" problem:
+## Hacking
 
-* /home/pi/Domoticasite/node_modules/wiring-pi/lib
+Modify files in order to avoid "Unable find npm package" problem:
 
-    `module.exports = require('../build/Release/wiringPi.node');`
-
-* /home/pi/Domoticasite/node_modules/node-dht-sensor  
-    `"main": "./build/Release/node_dht_sensor.node",`
-
-    `"name": "node-dht-sensor.node",`
-
+    mv /home/pi/Domoticasite-node/programs/server/npm/node_modules/wiring-pi/build/Release/wiringPi.node /home/pi/Domoticasite-node/programs/server/npm/node_modules/wiring-pi/build/Release/wiringPi
+ 
+    mv /home/pi/Domoticasite-node/programs/server/npm/node_modules/node-dht-sensor/build/Release/node-dht-sensor.node /home/pi/Domoticasite-node/programs/server/npm/node_modules/node-dht-sensor/build/Release/node-dht-sensor
+   
 
 ## Forever
 
