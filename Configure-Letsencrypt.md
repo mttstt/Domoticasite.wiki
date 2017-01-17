@@ -1,10 +1,11 @@
 #### Renew certificate
-    $ ./home/pi/letsencrypt/letsencrypt-auto -d matteosetti.noip.me --apache -m mtt_xxx@yahoo.it --redirect --agree-tos --renew-by-default
+There are problem with sslh:
 
-#### With crontab
+  https://github.com/certbot/certbot/issues/341 
 
-    0 5 1 * * /path/to/somewhere/letsencrypt-auto -d MY_DOMAIN1 -d MY_DOMAIN2 --apache -m MY_EMAIL --redirect --agree-tos --renew-by-default > /dev/null 2>&1
+So manualy make these step
 
-#### There are problem with sslh:
-
-    https://github.com/certbot/certbot/issues/341 
+* modify /etc/apache2/site
+* modify /etc/apache2/site-enables/defaul.conf 4443 --> 433
+* surdo /etc/init.d/apache2 restart
+*  sudo /home/pi/letsencrypt/letsencrypt-auto -d matteosetti.noip.me --apache -m mtt_xxx@yahoo.it --redirect --agree-tos --renew-by-default
