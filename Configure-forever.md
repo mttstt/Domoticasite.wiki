@@ -29,3 +29,5 @@ meteor build --settings ../production-settings.json --architecture=os.linux.x86_
     forever stop my-project-node/main.js
 
 
+
+
