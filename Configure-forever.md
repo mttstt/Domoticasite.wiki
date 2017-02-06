@@ -16,6 +16,8 @@ From http://stackoverflow.com/questions/25677701/how-to-run-meteor-forever-and-i
     cd ../my-project-node/programs/server
     npm install
 
+oppure ???
+meteor build --settings ../production-settings.json --architecture=os.linux.x86_64 --directory ../Domoticasite-node
 
     # -g means globally : give access to forever to all users on the system
     sudo npm install -g forever
