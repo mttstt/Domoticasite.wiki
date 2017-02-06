@@ -29,5 +29,14 @@ meteor build --settings ../production-settings.json --architecture=os.linux.x86_
     forever stop my-project-node/main.js
 
 
+###/etc/enviroment
 
+export WIRINGPI_GPIOMEM=1
+PORT=443
+MONGO_URL=mongodb://localhost/Domoticasite
+ROOT_URL=https://matteosetti.noip.me
+
+
+### /etc/profile.d/METEOR_SETTINGS.sh
+export METEOR_SETTINGS=$(cat /home/pi/production-settings.json)
 
