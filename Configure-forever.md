@@ -2,9 +2,9 @@
 
 Modify files in order to avoid "Unable find npm package" problem:
 
-   mv /home/pi/Domoticasite/node_modules/wiring-pi/build/Release/wiring-pi.node /home/pi/Domoticasite/node_modules/wiring-pi/build/Release/wiring-pi
+    mv /home/pi/Domoticasite/node_modules/wiring-pi/build/Release/wiring-pi.node /home/pi/Domoticasite/node_modules/wiring-pi/build/Release/wiring-pi
 
-   mv /home/pi/Domoticasite/node_modules/node-dht-sensor/build/Release/node_dht_sensor.node /Domoticasite/node_modules/node-dht-sensor/build/Release/node_dht_sensor
+    mv /home/pi/Domoticasite/node_modules/node-dht-sensor/build/Release/node_dht_sensor.node /Domoticasite/node_modules/node-dht-sensor/build/Release/node_dht_sensor
 
 
 ## Forever
