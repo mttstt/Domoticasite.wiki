@@ -12,7 +12,7 @@ Modify files in order to avoid "Unable find npm package" problem:
 From http://stackoverflow.com/questions/25677701/how-to-run-meteor-forever-and-is-it-good-using-3rd-party-database
 
     cd my-project-meteor
-    meteor build --settings ../production-settings.json --architecture=os.linux.x86_64 --directory ../Domoticasite-node
+    meteor build --architecture=os.linux.x86_64 --directory ../Domoticasite-node
     cd ../my-project-node/programs/server
     npm install
 
