@@ -2,9 +2,15 @@
 
 Modify files in order to avoid "Unable find npm package" problem:
 
-    mv /home/pi/Domoticasite/node_modules/wiring-pi/build/Release/wiring-pi.node /home/pi/Domoticasite/node_modules/wiring-pi/build/Release/wiring-pi
+* /Domoticasite/node_modules/wiring-pi/lib/exports.js
 
-    mv /home/pi/Domoticasite/node_modules/node-dht-sensor/build/Release/node_dht_sensor.node /Domoticasite/node_modules/node-dht-sensor/build/Release/node_dht_sensor
+     module.exports = require('../build/Release/wiringPi'); => module.exports = require('../build/Release/wiringPi.node');
+
+* /home/pi/Domoticasite/node_modules/node-dht-sensor/package.json
+
+     ...
+      "main": "./build/Release/node_dht_sensor", =>  "main": "./build/Release/node_dht_sensor.node",
+     ...
 
 
 ## Forever
