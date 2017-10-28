@@ -1,6 +1,10 @@
 # Install Guide
 With the following instructions you will be able create Domoticasite and install it on Raspberry.
 
+## Install git
+sudo apt-get install git
+
+
 ## Meteor onRaspberry
 I used Universal fork on Meteor 1.3.4.1
 
