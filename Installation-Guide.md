@@ -1,6 +1,11 @@
 # Install Guide
 With the following instructions you will be able create Domoticasite and install it on Raspberry.
 
+## Prepare the system
+sudo apt-get update
+sudo apt-get upgrade
+sudo reboot
+
 ## Install git
 sudo apt-get install git
 
