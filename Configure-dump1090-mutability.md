@@ -4,7 +4,15 @@ Required:
 * Apache 2.4
 * dump1090-mutability
 
-_sudo apt-get install dump1090-mutability_
+
+sudo apt-get install libusb-1.0-0-dev librtlsdr-dev
+sudo wget https://github.com/mutability/dump1090/releases/download/v1.14/dump1090-mutability_1.14_armhf.deb
+
+
+_http://podtynnyi.com/2015/10/11/installing-rtlsdr-on-raspberry-pi-2/_
+_https://blackswan.ch/archives/567_
+_https://forum.planefinder.net/threads/raspberry-pi-b-rpi2-rpi3-installation-instructions-for-raspbian-dump1090-data-feeder.241/_
+
  
 
 
