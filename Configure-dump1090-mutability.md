@@ -4,7 +4,9 @@ Required:
 * Apache 2.4
 * dump1090-mutability
 
-_https://forum.planefinder.net/threads/raspberry-pi-b-rpi2-rpi3-installation-instructions-for-raspbian-dump1090-data-feeder.241/#post-2475_
+_sudo apt-get install dump1090-mutability_
+ 
+
 
 ### Configuration dump1090-mutability
 
