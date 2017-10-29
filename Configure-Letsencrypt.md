@@ -1,4 +1,8 @@
 #### Install Letsencrypt
+
+* sudo apt-get install python-certbot-apache
+* certbot --apache
+
 https://pimylifeup.com/raspberry-pi-ssl-lets-encrypt/
 
 
