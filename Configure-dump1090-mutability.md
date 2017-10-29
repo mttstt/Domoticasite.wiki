@@ -6,6 +6,7 @@ Required:
 
 
 sudo apt-get install libusb-1.0-0-dev librtlsdr-dev
+
 sudo wget https://github.com/mutability/dump1090/releases/download/v1.14/dump1090-mutability_1.14_armhf.deb
 
 
