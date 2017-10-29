@@ -7,5 +7,6 @@ Share port 443 ssh e ssl
 4. make
 5. sudo make intsall
 6. sudo cp scripts/etc.init.d.sslh /etc/init.d/sslh
+7. update-rc.d sslh defaults
 
 https://github.com/astiob/sslh
