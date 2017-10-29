@@ -9,6 +9,11 @@ sudo apt-get install libusb-1.0-0-dev librtlsdr-dev
 
 sudo wget https://github.com/mutability/dump1090/releases/download/v1.14/dump1090-mutability_1.14_armhf.deb
 
+Make /etc/modprobe.d/raspi-blacklist.conf
+    blacklist dvb_usb_rtl28xxu 
+    blacklist rtl2832 
+    blacklist rtl2830
+
 
 _http://podtynnyi.com/2015/10/11/installing-rtlsdr-on-raspberry-pi-2/_
 _https://blackswan.ch/archives/567_
