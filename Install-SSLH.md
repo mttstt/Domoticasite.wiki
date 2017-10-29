@@ -10,6 +10,8 @@ Share port 443 ssh e ssl
 7. sudo cp scripts/etc.init.d.sslh /etc/init.d/sslh
 8. sudo make install
 9. sudo cp scripts/etc.init.d.sslh /etc/init.d/sslh
-10. update-rc.d sslh defaults
+10 sudo nano /etc/init.d/sslh:
+   PREFIX=/usr
+11. update-rc.d sslh defaults
 
 https://github.com/astiob/sslh
