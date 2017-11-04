@@ -1,3 +1,12 @@
+### Install mongodb
+
+    sudo apt-get install mongodb
+
+Configure /etc/mongodb.conf
+ 
+    bind_ip = 127.0.0.1,192.168.1.132
+    port = 27017
+
 ### Problem Mongodb on raspberry
 
    The last version of mongodb running on raspberry is 2.4.6, because of raspberry is a 32-bit OS on ARM cpu.
