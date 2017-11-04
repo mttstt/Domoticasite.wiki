@@ -37,12 +37,12 @@ From http://stackoverflow.com/questions/25677701/how-to-run-meteor-forever-and-i
 
 ###/etc/enviroment
 
-export WIRINGPI_GPIOMEM=1
-PORT=3000
-MONGO_URL=mongodb://localhost/Domoticasite
-ROOT_URL=https://matteosetti.noip.me
+    export WIRINGPI_GPIOMEM=1
+    PORT=3000
+    MONGO_URL=mongodb://localhost/Domoticasite
+    ROOT_URL=https://matteosetti.noip.me
 
 
 ### /etc/profile.d/METEOR_SETTINGS.sh
-export METEOR_SETTINGS=$(cat /home/pi/production-settings.json)
+    export METEOR_SETTINGS=$(cat /home/pi/production-settings.json)
 
