@@ -10,5 +10,13 @@
     cd meteor ./script/generate-dev-bundle.sh > out.log 2>&1 &
     ./meteor > out2.log 2>&1 &
 
+#### Modify .bashrc:
+
+    alias meteor='$HOME/meteor/meteor'
+
+#### Check installed version:
+
+    meteor --version
+
      
 
