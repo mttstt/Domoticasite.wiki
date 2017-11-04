@@ -27,5 +27,8 @@ Configure /etc/mongodb.conf
 
     meteor --version
 
-     
+### Install npm
+
+    sudo apt-get install npm
+
 
