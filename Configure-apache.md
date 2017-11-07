@@ -2,8 +2,6 @@
 
 sudo /etc/apache2/sites-available/matteosetti.noip.me
 
-sudo ln -s matteosetti.noip.me ../sites-enabled/matteosetti.noip.me
-
 
     <IfModule mod_ssl.c>
         <VirtualHost _default_:4443>
