@@ -65,3 +65,8 @@ sudo /etc/apache2/sites-available/matteosetti.noip.me
 	    Listen 4443
     </IfModule>
     # vim: syntax=apache ts=4 sw=4 sts=4 sr noet
+
+
+Active module:
+
+    a2enmod mod_proxy
