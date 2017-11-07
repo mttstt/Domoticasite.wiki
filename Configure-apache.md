@@ -1,6 +1,6 @@
 ### Configuration Apache2 < 2.4.10
 
-/etc/apache2/sites-available/matteosetti.noip.me
+sudo /etc/apache2/sites-available/matteosetti.noip.me
 
 sudo ln -s matteosetti.noip.me ../sites-enabled/matteosetti.noip.me
 
