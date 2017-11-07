@@ -69,4 +69,4 @@ sudo /etc/apache2/sites-available/matteosetti.noip.me
 
 Active module:
 
-    a2enmod mod_proxy
+    sudo a2enmod proxy proxy_connect
