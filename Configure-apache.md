@@ -1,6 +1,6 @@
-### Configuration apache 2.4.10
+### Configuration Apache2 < 2.4.10
 
-/sites-enables/default-ssl.conf
+/etc/apache2/sites-available/matteosetti.noip.me
 
     <IfModule mod_ssl.c>
         <VirtualHost _default_:4443>
