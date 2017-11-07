@@ -69,4 +69,4 @@ sudo /etc/apache2/sites-available/matteosetti.noip.me
 
 Active module:
 
-    sudo a2enmod proxy proxy_connect
+    sudo a2enmod proxy proxy_connect rewrite
