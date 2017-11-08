@@ -1,6 +1,11 @@
-### Configuration Apache2 < 2.4.10
+Configuration Apache2 > 2.4.10
 
-sudo /etc/apache2/sites-enables/default-ssl.conf
+### Apache modules
+
+    sudo a2enmod proxy proxy_connect rewrite headers
+
+
+### /etc/apache2/sites-enables/default-ssl.conf
 
 
     <IfModule mod_ssl.c>
@@ -51,7 +56,7 @@ sudo /etc/apache2/sites-enables/default-ssl.conf
 
 
 
-/etc/apache2/ports.conf
+### /etc/apache2/ports.conf
 
     # If you just change the port or add more ports here, you will likely also
     # have to change the VirtualHost statement in
@@ -65,8 +70,3 @@ sudo /etc/apache2/sites-enables/default-ssl.conf
 	    Listen 4443
     </IfModule>
     # vim: syntax=apache ts=4 sw=4 sts=4 sr noet
-
-
-Active module:
-
-    sudo a2enmod proxy proxy_connect rewrite headers
