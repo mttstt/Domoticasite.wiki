@@ -11,7 +11,7 @@ The Domoticasite was created with meteor-kitchen (http://www.meteorkitchen.com) 
 * Copy Windows Domoticasite directory on Raspberry (e.g. /home/pi/Domoticasite)
 * On Raspberry cd in the Domoticasite dir and make:
 
-    `meteor npm install --save wiring-pi`
+    `meteor npm install --save wiringpi-node`
 
     `meteor npm install --save git+https://github.com/HardwareProjects/node-dht-sensor.git`
 * On Raspberry apply the following instructions in order to avoid root profile:
