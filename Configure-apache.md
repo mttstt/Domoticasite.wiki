@@ -1,6 +1,6 @@
 ### Configuration Apache2 < 2.4.10
 
-sudo /etc/apache2/sites-available/matteosetti.noip.me
+sudo /etc/apache2/sites-enables/default-ssl.conf
 
 
     <IfModule mod_ssl.c>
