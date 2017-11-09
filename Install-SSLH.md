@@ -1,17 +1,31 @@
-### Install & Configure SSLH
-Share port 443 ssh e ssl
+### Install SSLH
 
-    sudo apt-get install libwrap0-dev libconfig8-dev
-    git clone https://github.com/astiob/sslh.git
-    cd sslh
-    make
-    sudo cp sslh-fork /usr/local/sbin/sslh
-    sudo cp basic.cfg /etc/sslh.cfg
-    sudo cp scripts/etc.init.d.sslh /etc/init.d/sslh
-    sudo make install
-    sudo cp scripts/etc.init.d.sslh /etc/init.d/sslh
-    sudo nano /etc/init.d/sslh:
-       PREFIX=/usr
-    update-rc.d sslh defaults
+    https://github.com/yrutschle/sslh
 
-https://github.com/astiob/sslh
+
+### Configure SSLH
+
+	# This is a basic configuration file that should provide
+	# sensible values for "standard" setup.
+
+    verbose: false;
+    foreground: false;
+    inetd: false;
+    numeric: false;
+    transparent: false;
+    timeout: 2;
+    user: "nobody";
+    pidfile: "/var/run/sslh.pid";
+
+
+    # Change hostname with your external address name.
+    listen:
+    (
+        { host: "192.168.1.132"; port: "443"; }
+    );
+
+    protocols:
+    (
+         { name: "ssh"; service: "ssh"; host: "192.168.1.132"; port: "22"; },
+         { name: "ssl"; host: "192.168.1.132"; port: "4443"; log_level: 1; }
+    );
